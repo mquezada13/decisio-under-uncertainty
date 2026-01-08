@@ -1,0 +1,22 @@
+# python
+__pycache__/ *.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# notebooks
+.ipynb_checkpoints/
+
+# mac
+.DS_Store
+
+# data (no heavy datasets)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# misc
+*.log
